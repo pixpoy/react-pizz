@@ -1,0 +1,35 @@
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+    margin: 0 auto;
+    padding-left: 30px;
+    margin-top: 15px;
+    padding-right: 30px;
+}
+.item{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+.item button{
+ padding: 10px 20px;
+ border-radius: 20px;
+ cursor: pointer;
+}
+.item button:active{
+    background-color: black;
+    color: white;
+    
+}
+.item-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item-btn span{
+    cursor: pointer;
+    color: rgb(246, 93, 12);
+}
+/* / */

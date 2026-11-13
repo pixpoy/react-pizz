@@ -1,0 +1,50 @@
+.sort-menu {
+    position: relative;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    display: flex;
+  }
+  
+  .sort-selected {
+    color: #ff6f47;
+    cursor: pointer;
+    font-weight: bold;
+    border-bottom: 1px dashed #ff6f47;
+  }
+  
+  .sort-selected:hover {
+    color: #ff5430;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 26px;
+    left: 100px;
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    z-index: 1000;
+    width: 200px;
+    padding: 10px 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .dropdown-menu li {
+    padding: 8px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .dropdown-menu li:hover {
+    background-color: #f6f6f6;
+  }
+  
+  .dropdown-menu li.active {
+    background-color: #ff6f47;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+  }
+  
